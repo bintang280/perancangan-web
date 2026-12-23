@@ -3,7 +3,7 @@
 Halaman katalog digital Perpustakaan Kampus yang dibangun menggunakan HTML, CSS, Tailwind CSS, dan JavaScript.
 
 ## Tautan
-- **Desain Figma:** [Lihat Desain Figma](https://www.figma.com/design/Y6eopSdrEUQymU0M8aQxLR/Untitled?node-id=0-1&t=qhS6VZspyWt34Wj2-1)
+- **Desain Figma:** [Lihat Desain Figma](https://www.figma.com/design/Q6D3PnKBc7ad2U0vD451oI/Untitled?node-id=0-1&t=JRONojceLRijGpJz-1)
 
 ## Struktur File
 - `tampilan.html` — Struktur halaman utama
